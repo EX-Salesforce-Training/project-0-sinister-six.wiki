@@ -1,9 +1,11 @@
 ### Carlo
-Finished implementing entities and relationships into org yesterday, and set up some organization-wide defaults (OWD's) and a few profiles (but no people). Trying to implement some fields in one object in another object.
+Finished implementing entities and relationships into org yesterday, and set up some organization-wide defaults (OWD's) and a few profiles (but no people). Need to reconsider the relationships between objects (master-detail? lookup?)
 
 ### Jerry
 Ran into roadblock, ERD was too simple. Currently going more in-depth, restructuring ERD with better differentiation between sales and administration departments, possibly with no direct relation.
 
+### Brendon
+Finished implementing ERD objects and relationships into playground, needs to implement more master-detail relationships, rather than lookups.
 
 ### Samuel
 Finishing up ERD, about to implement into org. No roadblocks.
