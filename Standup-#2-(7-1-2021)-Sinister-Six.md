@@ -4,8 +4,6 @@ Finished implementing entities and relationships into org yesterday, and set up 
 ### Jerry
 Ran into roadblock, ERD was too simple. Currently going more in-depth, restructuring ERD with better differentiation between sales and administration departments, possibly with no direct relation.
 
-### Brendon
-
 
 ### Samuel
 Finishing up ERD, about to implement into org. No roadblocks.
